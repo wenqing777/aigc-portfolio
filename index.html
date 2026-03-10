@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的作品集 | AIGC 产品经理</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* 添加一点光晕效果，增加科技感 */
+        .glow {
+            box-shadow: 0 0 20px rgba(59, 130, 246, 0.5);
+        }
+    </style>
+</head>
+<body class="bg-gray-950 text-gray-200 font-sans antialiased selection:bg-blue-500 selection:text-white">
+
+    <nav class="max-w-4xl mx-auto px-6 py-8 flex justify-between items-center">
+        <div class="text-xl font-bold tracking-tighter text-white">YourName<span class="text-blue-500">.AI</span></div>
+        <div class="space-x-6 text-sm text-gray-400">
+            <a href="#work" class="hover:text-white transition">项目实战</a>
+            <a href="#vibecoding" class="hover:text-white transition">Vibecoding 实验室</a>
+            <a href="#contact" class="hover:text-white transition">联系我</a>
+        </div>
+    </nav>
+
+    <header class="max-w-4xl mx-auto px-6 py-20">
+        <h1 class="text-5xl font-extrabold text-white mb-6 tracking-tight">
+            Hi, 我是 曹文清 👋 <br>
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-500">AIGC 产品经理 & Builder</span>
+        </h1>
+        <p class="text-xl text-gray-400 mb-10 leading-relaxed max-w-2xl">
+            我懂大模型的边界，也懂用户的痛点。我不仅写 PRD，也用 Prompt 和 Cursor 亲手构建 AI Agent。我致力于将前沿的图像、视频生成技术转化为极致的创新产品体验。
+        </p>
+        <div class="flex space-x-4">
+            <a href="#work" class="bg-white text-black px-6 py-3 rounded-full font-medium hover:bg-gray-200 transition">查看作品</a>
+            <a href="https://github.com/你的github" target="_blank" class="border border-gray-700 px-6 py-3 rounded-full font-medium hover:bg-gray-800 transition">GitHub</a>
+        </div>
+    </header>
+
+    <section id="work" class="max-w-4xl mx-auto px-6 py-16 border-t border-gray-800">
+        <h2 class="text-2xl font-bold text-white mb-8">🛠️ AIGC 产品实战 (图片 & 视频)</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="bg-gray-900 rounded-2xl overflow-hidden border border-gray-800 hover:border-blue-500 transition duration-300">
+                <div class="h-48 bg-gray-800 flex items-center justify-center text-gray-500">
+                    [在这里替换为你的产品截图或视频动图 GIF]
+                </div>
+                <div class="p-6">
+                    <h3 class="text-lg font-bold text-white mb-2">AI 视频生成工具重构</h3>
+                    <p class="text-sm text-gray-400 mb-4">通过优化提示词底层逻辑和工作流，将视频生成成功率提升 30%。主导了从需求调研到上线的完整流程。</p>
+                    <div class="flex space-x-2">
+                        <span class="text-xs bg-gray-800 px-2 py-1 rounded text-blue-400">PRD 撰写</span>
+                        <span class="text-xs bg-gray-800 px-2 py-1 rounded text-purple-400">视频大模型</span>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-gray-900 rounded-2xl overflow-hidden border border-gray-800 hover:border-blue-500 transition duration-300">
+                <div class="h-48 bg-gray-800 flex items-center justify-center text-gray-500">
+                    [在这里替换为你的图片生成案例截图]
+                </div>
+                <div class="p-6">
+                    <h3 class="text-lg font-bold text-white mb-2">商业级 AI 图像工作流设计</h3>
+                    <p class="text-sm text-gray-400 mb-4">基于 Midjourney 和 Stable Diffusion 设计的自动化出图工作流，为电商团队节省 50% 视觉成本。</p>
+                    <div class="flex space-x-2">
+                        <span class="text-xs bg-gray-800 px-2 py-1 rounded text-blue-400">Stable Diffusion</span>
+                        <span class="text-xs bg-gray-800 px-2 py-1 rounded text-purple-400">ComfyUI</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="vibecoding" class="max-w-4xl mx-auto px-6 py-16 border-t border-gray-800">
+        <h2 class="text-2xl font-bold text-white mb-8">💻 Vibecoding 实验室</h2>
+        <p class="text-gray-400 mb-8 text-sm">作为不写底层代码的 PM，我使用 Cursor 和大模型直接“聊”出产品原型，验证想法。</p>
+        
+        <div class="rounded-xl bg-gray-900 border border-gray-800 shadow-2xl overflow-hidden">
+            <div class="bg-gray-950 px-4 py-3 flex items-center space-x-2 border-b border-gray-800">
+                <div class="w-3 h-3 rounded-full bg-red-500"></div>
+                <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
+                <div class="w-3 h-3 rounded-full bg-green-500"></div>
+                <span class="ml-4 text-xs text-gray-500 font-mono">cursor_projects.js</span>
+            </div>
+            <div class="p-6 font-mono text-sm text-gray-300 leading-relaxed overflow-x-auto">
+                <p><span class="text-purple-400">const</span> <span class="text-blue-400">myProjects</span> = [</p>
+                <p class="ml-4">{</p>
+                <p class="ml-8">name: <span class="text-green-400">'AI 提示词字典 (Inspired by Zara)'</span>,</p>
+                <p class="ml-8">status: <span class="text-green-400">'Live Demo'</span>,</p>
+                <p class="ml-8">description: <span class="text-green-400">'完全使用 Cursor + Claude 3.5 Sonnet 编写的交互式网页。'</span>,</p>
+                <p class="ml-8">link: <a href="#" class="text-blue-500 hover:underline">'点击体验 ->'</a></p>
+                <p class="ml-4">},</p>
+                <p class="ml-4">{</p>
+                <p class="ml-8">name: <span class="text-green-400">'个人知识库智能客服 Agent'</span>,</p>
+                <p class="ml-8">stack: [<span class="text-green-400">'Dify'</span>, <span class="text-green-400">'Cursor'</span>, <span class="text-green-400">'Vercel'</span>]</p>
+                <p class="ml-4">}</p>
+                <p>];</p>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="max-w-4xl mx-auto px-6 py-12 border-t border-gray-800 text-center">
+        <h2 class="text-xl font-bold text-white mb-6">准备好一起打造下一个爆款 AI 产品了吗？</h2>
+        <a href="mailto:你的邮箱@example.com" class="inline-block bg-blue-600 hover:bg-blue-700 text-white font-medium px-8 py-3 rounded-full transition glow">
+            发送邮件联系我
+        </a>
+        <p class="text-gray-600 text-sm mt-12">© 2026 Crafted with AI & Cursor.</p>
+    </footer>
+
+</body>
+</html>
